@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hello World - Quote of the Day</title>
+    <style>
+        :root {
+            --primary-color: #d32f2f; /* Red 700 */
+            --secondary-color: #ffcdd2; /* Red 100 */
+            --text-color: #ffffff;
+            --card-bg: #b71c1c; /* Red 900 */
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--primary-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            text-align: center;
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            padding: 2rem;
+            border-radius: 1rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+            max-width: 90%;
+            width: 600px;
+            border: 2px solid var(--secondary-color);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        .quote-container {
+            margin-top: 2rem;
+            padding: 1.5rem;
+            background-color: rgba(255, 255, 255, 0.1);
+            border-left: 5px solid var(--secondary-color);
+            border-radius: 0.5rem;
+        }
+
+        blockquote {
+            font-size: 1.5rem;
+            font-style: italic;
+            margin: 0;
+            line-height: 1.6;
+        }
+
+        cite {
+            display: block;
+            margin-top: 1rem;
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            blockquote {
+                font-size: 1.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Hello World</h1>
+        <div class="quote-container">
+            <blockquote>
+                "To be bored is to turn down cold whatever life happens to be offering you at the moment."
+            </blockquote>
+            <cite>- Frederick Buechner</cite>
+        </div>
+    </div>
+</body>
+</html>
